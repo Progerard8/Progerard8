@@ -57,7 +57,6 @@ Busco pràctiques de programació i desenvolupament de videojocs, millor a Giron
 - [**c-code-project**](https://github.com/Progerard8/c-code-project) — deu exercicis de C++17 ordenats per dificultat, de les variables a l'herència i el polimorfisme.
 - [**SFML**](https://github.com/Progerard8/SFML) — treballs i pràctiques amb SFML 3 en C++: l'activitat de depuració del Timber, amb vuit errors corregits, i un mosaic de 50 formes geomètriques.
 - [**gerard.freixas.com**](https://voidstrike-projecte.vercel.app) — la meva web personal.
-- [**SQL**](https://github.com/Progerard8/SQL-) — pràctiques d'Oracle SQL: el simulacre de l'examen RA3 (Floristeria DAM) resolt, amb el disseny de les taules i les claus foranes, els INSERT i sis consultes amb JOIN, GROUP BY i subconsultes.
 ## Ara estic aprenent
 
 - Més C++ aplicat a Unreal Engine 5 i Unity Fent servir SFML
