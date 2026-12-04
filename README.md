@@ -9,7 +9,7 @@ Busco pràctiques de programació i desenvolupament de videojocs, millor a Giron
 - Desenvolupo videojocs amb **Unreal Engine 5** i **C++**
 - Aprenc **xarxes** i **ciberseguretat**
 - Creo pàgines web per presentar els meus jocs (HTML i CSS)
-- Practico cada dia amb exercicis i projectes petits
+- Practico amb exercicis i projectes petits
 
 <div align="center">
 
